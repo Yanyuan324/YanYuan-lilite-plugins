@@ -26,27 +26,6 @@
       ],
       "version": "1.0.6",
       "changelog": "1.0.6：三方代码审查合并修复。弹幕流式预加载防爆内存；先弹幕和AI空降再下视频；找下一集失败可重试；多P合集按cid定位。"
-    },
-    {
-      "author": "衍远",
-      "downloads": 0,
-      "file": "plugins/插件入口-1.0.3.js",
-      "homepage": "https://github.com/Yanyuan324/YanYuan-lilite-plugins",
-      "icon": "puzzlepiece.extension.fill purple",
-      "id": "org.yanyuan.plugin-tab",
-      "kind": "plugin",
-      "name": "插件入口",
-      "sha256": "f6ad7e7efdbe529e5567c8b65b1a8275bb60768d23ec32baf7bafe9ffaa164b9",
-      "size": 762,
-      "summary": "「我的」里加插件入口，一键跳插件管理更新卸载。",
-      "tags": [],
-      "updated": "2026-12-25T06:53:20.007015+08:00",
-      "uses": [
-        "feed.tab",
-        "page"
-      ],
-      "version": "1.0.3",
-      "changelog": "1.0.3：上一版三个跳转都不行，换六个地址继续测。"
     }
   ]
 }
