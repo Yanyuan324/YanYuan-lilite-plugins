@@ -26,6 +26,27 @@
       ],
       "version": "1.06",
       "changelog": "1.06：三方代码审查合并修复。弹幕流式预加载防爆内存；先弹幕和AI空降再下视频；找下一集失败可重试；多P合集按cid定位。"
+    },
+    {
+      "author": "衍远",
+      "downloads": 0,
+      "file": "plugins/org.yanyuan.plugin-tab-1.00.js",
+      "homepage": "https://github.com/Yanyuan324/YanYuan-lilite-plugins",
+      "icon": "puzzlepiece.extension.fill purple",
+      "id": "org.yanyuan.plugin-tab",
+      "kind": "plugin",
+      "name": "插件页签",
+      "sha256": "8a0c5f790771c7acb7e3c4c3ce35bace77c8e7e6cbd687c3e5405431ef63ff3c",
+      "size": 1789,
+      "summary": "首页频道栏加一个「插件」页签，「我的」里加插件入口，方便找插件和看更新。",
+      "tags": [],
+      "updated": "2026-12-25T06:44:36.492849+08:00",
+      "uses": [
+        "feed.tab",
+        "page"
+      ],
+      "version": "1.00",
+      "changelog": "1.00：首版。首页频道栏「插件」页签 +「我的」插件入口。"
     }
   ]
 }
