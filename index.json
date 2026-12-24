@@ -6,17 +6,17 @@
     {
       "author": "衍远",
       "downloads": 0,
-      "file": "plugins/合集番剧预加载-1.06.js",
+      "file": "plugins/合集番剧预加载-1.0.6.js",
       "homepage": "",
       "icon": "play.circle.fill purple",
       "id": "org.yanyuan.next-episode-prefetch",
       "kind": "plugin",
       "name": "合集/番剧预加载",
-      "sha256": "1faec6f74ff415f9cae98610ab78c9883d9397e911ce7a642746bb8157c3cf49",
-      "size": 13336,
+      "sha256": "9e91cbe1030f4d654ad7d9976300bf2ff9b878209be24d0879a5baf5b1270ea0",
+      "size": 13337,
       "summary": "看合集或番剧时提前缓存下一集和弹幕，并算好片头广告等空降片段，播完直接接上不用等缓冲。",
       "tags": [],
-      "updated": "2026-12-25T06:27:50.195198+08:00",
+      "updated": "2026-12-25T06:50:41.939281+08:00",
       "uses": [
         "player",
         "settings",
@@ -24,29 +24,29 @@
         "network",
         "ai"
       ],
-      "version": "1.06",
-      "changelog": "1.06：三方代码审查合并修复。弹幕流式预加载防爆内存；先弹幕和AI空降再下视频；找下一集失败可重试；多P合集按cid定位。"
+      "version": "1.0.6",
+      "changelog": "1.0.6：三方代码审查合并修复。弹幕流式预加载防爆内存；先弹幕和AI空降再下视频；找下一集失败可重试；多P合集按cid定位。"
     },
     {
       "author": "衍远",
       "downloads": 0,
-      "file": "plugins/插件入口-1.02.js",
+      "file": "plugins/插件入口-1.0.2.js",
       "homepage": "https://github.com/Yanyuan324/YanYuan-lilite-plugins",
       "icon": "puzzlepiece.extension.fill purple",
       "id": "org.yanyuan.plugin-tab",
       "kind": "plugin",
       "name": "插件入口",
-      "sha256": "cb34684fe96f39ec0c7eb3ae33321f9705832d329848977e2e02dbbf6bc80aa4",
-      "size": 1230,
+      "sha256": "5632fe816e7f5a9cd3f2be66a74ccea9680a42bf333f88fb42ed5612a56fc52c",
+      "size": 1231,
       "summary": "「我的」里加插件入口，一键跳插件管理更新卸载。",
       "tags": [],
-      "updated": "2026-12-25T06:47:23.558538+08:00",
+      "updated": "2026-12-25T06:50:41.939524+08:00",
       "uses": [
         "feed.tab",
         "page"
       ],
-      "version": "1.02",
-      "changelog": "1.02：改名插件入口，去掉首页视频页签，「我的」入口页加跳插件管理按钮（测试中）。"
+      "version": "1.0.2",
+      "changelog": "1.0.2：改名插件入口，去掉首页视频页签，「我的」入口页加跳插件管理按钮（测试中）。"
     }
   ]
 }
