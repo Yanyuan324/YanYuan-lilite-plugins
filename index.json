@@ -6,7 +6,7 @@
     {
       "author": "衍远",
       "downloads": 0,
-      "file": "plugins/org.yanyuan.next-episode-prefetch-1.06.js",
+      "file": "plugins/合集番剧预加载-1.06.js",
       "homepage": "",
       "icon": "play.circle.fill purple",
       "id": "org.yanyuan.next-episode-prefetch",
@@ -30,7 +30,7 @@
     {
       "author": "衍远",
       "downloads": 0,
-      "file": "plugins/org.yanyuan.plugin-tab-1.02.js",
+      "file": "plugins/插件入口-1.02.js",
       "homepage": "https://github.com/Yanyuan324/YanYuan-lilite-plugins",
       "icon": "puzzlepiece.extension.fill purple",
       "id": "org.yanyuan.plugin-tab",
