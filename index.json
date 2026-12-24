@@ -1,0 +1,50 @@
+{
+  "formatVersion": 1,
+  "items": [
+    {
+      "author": "衍远",
+      "downloads": 0,
+      "file": "plugins/org.yanyuan.plugin-bridge.js",
+      "homepage": "",
+      "icon": "antenna.radiowaves.left.and.right blue",
+      "id": "org.yanyuan.plugin-bridge",
+      "kind": "plugin",
+      "name": "插件桥",
+      "sha256": "5fc981ef7996ccc79c99919756845ab444b2afc46c40bbc89b8b0af3dfd56c9a",
+      "size": 7326,
+      "summary": "自动接收并启用新插件，自动回传日志，不用手动导入。",
+      "tags": [],
+      "updated": "2026-12-25",
+      "uses": [
+        "page",
+        "settings",
+        "storage",
+        "network"
+      ],
+      "version": "2.7"
+    },
+    {
+      "author": "衍远",
+      "downloads": 0,
+      "file": "plugins/org.yanyuan.next-episode-prefetch.js",
+      "homepage": "",
+      "icon": "play.circle.fill purple",
+      "id": "org.yanyuan.next-episode-prefetch",
+      "kind": "plugin",
+      "name": "下一集预加载",
+      "sha256": "042edf32046fd8d4405e889237ea0a75e7a231de716edf34f83c78c5a7e89629",
+      "size": 10924,
+      "summary": "看合集或番剧播到 80% 时，提前下好下一集的开头和弹幕，并算好片头广告等空降片段，播完直接接上不用等缓冲。",
+      "tags": [],
+      "updated": "2026-12-25",
+      "uses": [
+        "player",
+        "settings",
+        "storage",
+        "network",
+        "ai"
+      ],
+      "version": "2.0"
+    }
+  ]
+}
