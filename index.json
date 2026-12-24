@@ -30,23 +30,23 @@
     {
       "author": "衍远",
       "downloads": 0,
-      "file": "plugins/插件入口-1.0.2.js",
+      "file": "plugins/插件入口-1.0.3.js",
       "homepage": "https://github.com/Yanyuan324/YanYuan-lilite-plugins",
       "icon": "puzzlepiece.extension.fill purple",
       "id": "org.yanyuan.plugin-tab",
       "kind": "plugin",
       "name": "插件入口",
-      "sha256": "5632fe816e7f5a9cd3f2be66a74ccea9680a42bf333f88fb42ed5612a56fc52c",
-      "size": 1231,
+      "sha256": "f6ad7e7efdbe529e5567c8b65b1a8275bb60768d23ec32baf7bafe9ffaa164b9",
+      "size": 762,
       "summary": "「我的」里加插件入口，一键跳插件管理更新卸载。",
       "tags": [],
-      "updated": "2026-12-25T06:50:41.939524+08:00",
+      "updated": "2026-12-25T06:53:20.007015+08:00",
       "uses": [
         "feed.tab",
         "page"
       ],
-      "version": "1.0.2",
-      "changelog": "1.0.2：改名插件入口，去掉首页视频页签，「我的」入口页加跳插件管理按钮（测试中）。"
+      "version": "1.0.3",
+      "changelog": "1.0.3：上一版三个跳转都不行，换六个地址继续测。"
     }
   ]
 }
