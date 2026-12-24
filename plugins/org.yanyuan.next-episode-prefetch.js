@@ -1,7 +1,7 @@
 // ==LiLite==
 // @id          org.yanyuan.next-episode-prefetch
 // @name        下一集预加载
-// @version     1.00
+// @version     1.01
 // @description 看合集或番剧播到 80% 时，提前下好下一集的开头和弹幕，并算好片头广告等空降片段，播完直接接上不用等缓冲。
 // @icon        play.circle.fill purple
 // @author      衍远
@@ -9,6 +9,20 @@
 
 const s = lilite.settings({
   enabled: { title: '开启预加载', default: true },
+  triggerAt: {
+    title: '看到多少开始预加载',
+    default: 80,
+    options: [50, 60, 70, 80, 90],
+    description: '当前集看到这个百分比时，开始缓存下一集',
+  },
+  cachePercent: {
+    title: '缓存下一集多少',
+    default: 30,
+    options: [10, 20, 30, 50, 100],
+    description: '提前缓存下一集内容的百分比',
+  },
+  danmaku: { title: '弹幕一起预加载', default: true },
+  aiSkip: { title: 'AI 空降预计算', default: true, description: '提前算好片头广告等可跳过片段，会用你配的 AI 额度' },
   tip: {
     title: '预加载提示文字',
     default: '下一集已预加载~',
@@ -16,7 +30,16 @@ const s = lilite.settings({
   },
 })
 
-const CHUNK = 32 * 1024
+lilite.page('下一集预加载', () => [
+  { header: '预加载', note: '看合集或番剧时，提前缓存下一集，播完直接接上不用等缓冲。' },
+  { title: '开启预加载', toggle: () => !!s.enabled, onToggle: v => { s.enabled = v } },
+  { title: '看到多少开始预加载', subtitle: (s.triggerAt || 80) + '%，在插件设置里改' },
+  { title: '缓存下一集多少', subtitle: (s.cachePercent || 30) + '%，在插件设置里改' },
+  { title: '弹幕一起预加载', toggle: () => s.danmaku !== false, onToggle: v => { s.danmaku = v } },
+  { title: 'AI 空降预计算', toggle: () => s.aiSkip !== false, onToggle: v => { s.aiSkip = v } },
+], { entry: 'settings', symbol: 'play.circle.fill', color: 'purple' })
+
+const CHUNK = 128 * 1024
 const TIMEOUT = 15000
 const load = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d } catch { return d } }
 const save = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)) } catch {} }
@@ -160,21 +183,25 @@ async function firstBytes(urls, total) {
   throw lastErr || new Error('下载失败')
 }
 
-const target = (bandwidth, cap) => bandwidth
-  ? Math.min(cap, Math.max(256 * 1024, Math.round(bandwidth / 8 * 15)))
-  : cap
+const target = (bandwidth, durationSec, cap) => {
+  const percent = Math.min(100, Math.max(1, Number(s.cachePercent) || 30))
+  const seconds = (durationSec || 600) * percent / 100
+  return bandwidth
+    ? Math.min(cap, Math.max(256 * 1024, Math.round(bandwidth / 8 * seconds)))
+    : cap
+}
 
 async function prefetch(job) {
   if (busy || doneKeys.has(job.key)) return
   busy = true
   try {
     const { video, audio } = await streamInfo(job)
-    await firstBytes(video.urls, target(video.bandwidth, 6 * 1024 * 1024))
+    await firstBytes(video.urls, target(video.bandwidth, job.durationSec, 300 * 1024 * 1024))
     if (audio && audio.urls.length) {
-      try { await firstBytes(audio.urls, target(audio.bandwidth, 1024 * 1024)) } catch {}
+      try { await firstBytes(audio.urls, target(audio.bandwidth, job.durationSec, 30 * 1024 * 1024)) } catch {}
     }
-    await prefetchDanmaku(job)
-    await precomputeSegments(job)
+    if (s.danmaku !== false) await prefetchDanmaku(job)
+    if (s.aiSkip !== false) await precomputeSegments(job)
     doneKeys.add(job.key)
     console.log('下一集预加载完成', job.label || job.key)
   } catch (e) {
@@ -194,7 +221,7 @@ async function findNext(video, state) {
         e.bvid === video.bvid || (state && state.cid && e.cid === state.cid))
       const next = i >= 0 ? eps[i + 1] : null
       if (next && next.bvid && next.cid) {
-        return { bvid: next.bvid, cid: next.cid, key: next.bvid + '#' + next.cid, label: '合集下一集' }
+        return { bvid: next.bvid, cid: next.cid, durationSec: (next.arc && next.arc.duration) || next.duration || 0, key: next.bvid + '#' + next.cid, label: '合集下一集' }
       }
       return null
     }
@@ -223,6 +250,7 @@ async function findNext(video, state) {
     epId: next.id,
     pgc: true,
     key: next.bvid ? next.bvid + '#' + next.cid : 'ep' + next.id + '#' + next.cid,
+    durationSec: next.duration ? Math.round(next.duration / 1000) : 0,
     label: '番剧下一集',
   }
 }
@@ -245,7 +273,8 @@ lilite.player.on('start', (video, state) => {
 lilite.player.on('time', async (video, state) => {
   if (!pending || pending.done || !s.enabled) return
   if (!state || !state.duration) return
-  if (state.time < state.duration * 0.8 && state.duration - state.time > 60) return
+  const trigger = Math.min(99, Math.max(1, Number(s.triggerAt) || 80)) / 100
+  if (state.time < state.duration * trigger && state.duration - state.time > 60) return
   pending.done = true
   try {
     const job = await findNext(pending.video, pending.state)

@@ -10,8 +10,8 @@
       "id": "org.yanyuan.next-episode-prefetch",
       "kind": "plugin",
       "name": "下一集预加载",
-      "sha256": "2346e374ff3b3cf107b677a20e2fb4426d7351513e2a9cdb3e67f93fd9416f88",
-      "size": 10925,
+      "sha256": "54e6077b92d0e3e408bbe8084d9182b1748433d31c5d12b69a2c9a66f93eea21",
+      "size": 12716,
       "summary": "看合集或番剧播到 80% 时，提前下好下一集的开头和弹幕，并算好片头广告等空降片段，播完直接接上不用等缓冲。",
       "tags": [],
       "updated": "2026-12-25",
@@ -22,7 +22,7 @@
         "network",
         "ai"
       ],
-      "version": "1.00"
+      "version": "1.01"
     }
   ]
 }
