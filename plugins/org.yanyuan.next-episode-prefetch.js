@@ -1,7 +1,7 @@
 // ==LiLite==
 // @id          org.yanyuan.next-episode-prefetch
-// @name        下一集预加载
-// @version     1.01
+// @name        合集/番剧预加载
+// @version     1.02
 // @description 看合集或番剧播到 80% 时，提前下好下一集的开头和弹幕，并算好片头广告等空降片段，播完直接接上不用等缓冲。
 // @icon        play.circle.fill purple
 // @author      衍远
@@ -30,7 +30,7 @@ const s = lilite.settings({
   },
 })
 
-lilite.page('下一集预加载', () => [
+lilite.page('合集/番剧预加载', () => [
   { header: '预加载', note: '看合集或番剧时，提前缓存下一集，播完直接接上不用等缓冲。' },
   { title: '开启预加载', toggle: () => !!s.enabled, onToggle: v => { s.enabled = v } },
   { title: '看到多少开始预加载', subtitle: (s.triggerAt || 80) + '%，在插件设置里改' },
