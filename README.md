@@ -1,1 +1,11 @@
-# YanYuan-lilite-plugins
+# 衍远的轻哩源
+
+轻哩插件源，在轻哩插件市场添加源地址：
+
+`https://raw.githubusercontent.com/Yanyuan324/YanYuan-lilite-plugins/main/index.json`
+
+## 插件
+
+- **合集/番剧预加载**：看合集或番剧时提前缓存下一集和弹幕，并算好片头广告等空降片段，播完直接接上不用等缓冲。
+
+更新日志见 [CHANGELOG.md](CHANGELOG.md)。
