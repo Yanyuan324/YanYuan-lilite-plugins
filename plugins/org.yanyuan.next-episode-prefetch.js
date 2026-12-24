@@ -1,10 +1,10 @@
 // ==LiLite==
 // @id          org.yanyuan.next-episode-prefetch
 // @name        下一集预加载
-// @version     2.0
+// @version     1.00
 // @description 看合集或番剧播到 80% 时，提前下好下一集的开头和弹幕，并算好片头广告等空降片段，播完直接接上不用等缓冲。
 // @icon        play.circle.fill purple
-// @author      轻哩
+// @author      衍远
 // ==/LiLite==
 
 const s = lilite.settings({
