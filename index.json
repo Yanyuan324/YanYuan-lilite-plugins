@@ -6,17 +6,17 @@
     {
       "author": "衍远",
       "downloads": 0,
-      "file": "plugins/org.yanyuan.next-episode-prefetch-1.05.js",
+      "file": "plugins/org.yanyuan.next-episode-prefetch-1.06.js",
       "homepage": "",
       "icon": "play.circle.fill purple",
       "id": "org.yanyuan.next-episode-prefetch",
       "kind": "plugin",
       "name": "合集/番剧预加载",
-      "sha256": "dba314ee2df5432070908bbcf70c0b342fcc9a373289e4679398171a8527412a",
-      "size": 12426,
+      "sha256": "1faec6f74ff415f9cae98610ab78c9883d9397e911ce7a642746bb8157c3cf49",
+      "size": 13336,
       "summary": "看合集或番剧时提前缓存下一集和弹幕，并算好片头广告等空降片段，播完直接接上不用等缓冲。",
       "tags": [],
-      "updated": "2026-12-25",
+      "updated": "2026-12-25T06:27:50.195198+08:00",
       "uses": [
         "player",
         "settings",
@@ -24,7 +24,7 @@
         "network",
         "ai"
       ],
-      "version": "1.05"
+      "version": "1.06"
     }
   ]
 }
