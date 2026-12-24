@@ -6,14 +6,14 @@
     {
       "author": "衍远",
       "downloads": 0,
-      "file": "plugins/org.yanyuan.next-episode-prefetch-1.02.js",
+      "file": "plugins/org.yanyuan.next-episode-prefetch-1.03.js",
       "homepage": "",
       "icon": "play.circle.fill purple",
       "id": "org.yanyuan.next-episode-prefetch",
       "kind": "plugin",
       "name": "合集/番剧预加载",
-      "sha256": "2fe0d28ce82bad66eccecc804c0e37d4852a4806e89f59297632bf1f69dde0a0",
-      "size": 12724,
+      "sha256": "0be38aba8964cda74436a3c56a78ae54f2a6cc5aeee852a511286e83a55c83df",
+      "size": 11559,
       "summary": "看合集或番剧播到 80% 时，提前下好下一集的开头和弹幕，并算好片头广告等空降片段，播完直接接上不用等缓冲。",
       "tags": [],
       "updated": "2026-12-25",
@@ -24,7 +24,7 @@
         "network",
         "ai"
       ],
-      "version": "1.02"
+      "version": "1.03"
     }
   ]
 }
