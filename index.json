@@ -30,23 +30,23 @@
     {
       "author": "衍远",
       "downloads": 0,
-      "file": "plugins/org.yanyuan.plugin-tab-1.01.js",
+      "file": "plugins/org.yanyuan.plugin-tab-1.02.js",
       "homepage": "https://github.com/Yanyuan324/YanYuan-lilite-plugins",
       "icon": "puzzlepiece.extension.fill purple",
       "id": "org.yanyuan.plugin-tab",
       "kind": "plugin",
-      "name": "插件页签",
-      "sha256": "7b2803450df061a9d27a6e95e472c2334861384e9023a54b531553f42be56f37",
-      "size": 1841,
-      "summary": "首页频道栏加一个「插件」页签，「我的」里加插件入口，方便找插件和看更新。",
+      "name": "插件入口",
+      "sha256": "cb34684fe96f39ec0c7eb3ae33321f9705832d329848977e2e02dbbf6bc80aa4",
+      "size": 1230,
+      "summary": "「我的」里加插件入口，一键跳插件管理更新卸载。",
       "tags": [],
-      "updated": "2026-12-25T06:46:33.533227+08:00",
+      "updated": "2026-12-25T06:47:23.558538+08:00",
       "uses": [
         "feed.tab",
         "page"
       ],
-      "version": "1.01",
-      "changelog": "1.01：页签视频只留轻哩/LiLite 相关，过滤无关插件视频。"
+      "version": "1.02",
+      "changelog": "1.02：改名插件入口，去掉首页视频页签，「我的」入口页加跳插件管理按钮（测试中）。"
     }
   ]
 }
