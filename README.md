@@ -10,4 +10,4 @@
 
 ## Loon 插件
 
-- **哔哩哔哩跳轻哩**：浏览器打开哔哩哔哩视频/番剧链接自动跳轻哩。Loon 插件地址：`https://raw.githubusercontent.com/Yanyuan324/YanYuan-lilite-plugins/main/loon/哔哩哔哩跳轻哩.plugin`
+- **重定向到轻哩**：浏览器打开哔哩哔哩视频/番剧链接自动跳轻哩。Loon 插件地址：`https://raw.githubusercontent.com/Yanyuan324/YanYuan-lilite-plugins/main/loon/重定向到轻哩.plugin`
