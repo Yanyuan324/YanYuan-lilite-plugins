@@ -10,7 +10,7 @@ else if (ep) target = 'lilite://bangumi/ep' + ep[1]
 else if (ss) target = 'lilite://bangumi/ss' + ss[1]
 else if (space) target = 'lilite://space/' + space[1]
 else if (live) target = 'lilite://live/' + live[1]
-else if (url.includes('live.bilibili.com')) target = 'lilite://live'
+else if (url.includes('live.bilibili.com')) target = 'lilite://live/home'
 else target = 'lilite://home'
 if (target) {
   $done({ response: { status: 302, headers: { Location: target } } })
