@@ -10,6 +10,7 @@ else if (ep) target = 'lilite://bangumi/ep' + ep[1]
 else if (ss) target = 'lilite://bangumi/ss' + ss[1]
 else if (space) target = 'lilite://space/' + space[1]
 else if (live) target = 'lilite://live/' + live[1]
+else target = 'lilite://'
 if (target) {
   $done({ response: { status: 302, headers: { Location: target } } })
 } else {
