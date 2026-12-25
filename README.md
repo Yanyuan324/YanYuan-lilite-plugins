@@ -11,3 +11,4 @@
 ## Loon 插件
 
 - **重定向到轻哩**：浏览器打开哔哩哔哩视频/番剧链接自动跳轻哩。Loon 插件地址：`https://raw.githubusercontent.com/Yanyuan324/YanYuan-lilite-plugins/main/loon/重定向到轻哩.plugin`
+- **衍远本地规则**：Loon 规则订阅，手机和平板共用。订阅地址：`https://raw.githubusercontent.com/Yanyuan324/YanYuan-lilite-plugins/main/loon/衍远本地规则.list`
