@@ -1,12 +1,12 @@
 #!name=重定向到轻哩
 #!desc=浏览器打开哔哩哔哩视频、番剧、UP 主页、直播间、首页链接时，自动跳转到轻哩打开。需开启 MitM。
 #!author=衍远
-#!homepage=https://github.com/Yanyuan324/YanYuan-lilite-plugins
-#!icon=https://raw.githubusercontent.com/Yanyuan324/YanYuan-lilite-plugins/main/loon/icon.png
+#!homepage=https://github.com/Yanyuan324/YanYuan-plugins
+#!icon=https://raw.githubusercontent.com/Yanyuan324/YanYuan-plugins/main/loon/icon.png
 #!tag=哔哩哔哩,轻哩,跳转
 
 [Script]
-http-request ^https?://(www\.|m\.|space\.|live\.)?bilibili\.com/(video/BV|bangumi/play/(ep|ss)|space/|live/|\d+|/?(\?.*)?$) script-path=https://raw.githubusercontent.com/Yanyuan324/YanYuan-lilite-plugins/main/loon/%E9%87%8D%E5%AE%9A%E5%90%91%E5%88%B0%E8%BD%BB%E5%93%A9.js, tag=重定向到轻哩
+http-request ^https?://(www\.|m\.|space\.|live\.)?bilibili\.com/(video/BV|bangumi/play/(ep|ss)|space/|live/|\d+|/?(\?.*)?$) script-path=https://raw.githubusercontent.com/Yanyuan324/YanYuan-plugins/main/loon/%E9%87%8D%E5%AE%9A%E5%90%91%E5%88%B0%E8%BD%BB%E5%93%A9.js, tag=重定向到轻哩
 
 [Mitm]
 hostname = %APPEND% bilibili.com, www.bilibili.com, m.bilibili.com, space.bilibili.com, live.bilibili.com
