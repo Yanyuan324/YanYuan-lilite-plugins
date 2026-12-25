@@ -3,8 +3,8 @@
 #!author=衍远
 
 [Script]
-哔哩哔哩跳轻哩 = type=http-request, pattern=^https?://([a-z0-9-]+\.)?bilibili\.com/(video/BV|bangumi/play/(ep|ss)|space/|live/|\d+), script-path=https://raw.githubusercontent.com/Yanyuan324/YanYuan-lilite-plugins/main/loon/哔哩哔哩跳轻哩.js, requires-body=false, timeout=5
-哔哩哔哩短链跳轻哩 = type=http-request, pattern=^https?://b23\.tv/, script-path=https://raw.githubusercontent.com/Yanyuan324/YanYuan-lilite-plugins/main/loon/哔哩哔哩跳轻哩.js, requires-body=false, timeout=5
+http-request ^https?://([a-z0-9-]+\.)?bilibili\.com/(video/BV|bangumi/play/(ep|ss)|space/|live/|\d+) script-path=https://raw.githubusercontent.com/Yanyuan324/YanYuan-lilite-plugins/main/loon/哔哩哔哩跳轻哩.js, tag=哔哩哔哩跳轻哩
+http-request ^https?://b23\.tv/ script-path=https://raw.githubusercontent.com/Yanyuan324/YanYuan-lilite-plugins/main/loon/哔哩哔哩跳轻哩.js, tag=哔哩哔哩短链跳轻哩
 
 [MITM]
 hostname = %APPEND% *.bilibili.com, b23.tv
