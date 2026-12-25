@@ -1,0 +1,13 @@
+# 衍远直连规则
+
+DOMAIN-SUFFIX,apple-cloudkit.com
+DOMAIN-SUFFIX,apple.co
+DOMAIN-SUFFIX,apple.com
+DOMAIN-SUFFIX,apple.com.cn
+DOMAIN-SUFFIX,appstore.com
+DOMAIN-SUFFIX,cdn-apple.com
+DOMAIN-SUFFIX,icloud-content.com
+DOMAIN-SUFFIX,icloud.com
+DOMAIN,lf-webcast-gr-sourcecdn.bytegecko.com
+DOMAIN-SUFFIX,mzstatic.com
+DOMAIN,rmonitor.qq.com
