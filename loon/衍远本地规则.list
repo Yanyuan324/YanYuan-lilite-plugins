@@ -1,0 +1,33 @@
+# 衍远本地规则
+# 手机和平板订阅同一份，更新后两边自动同步
+
+# 直连
+DOMAIN-SUFFIX,apple-cloudkit.com,DIRECT
+DOMAIN-SUFFIX,apple.co,DIRECT
+DOMAIN-SUFFIX,apple.com,DIRECT
+DOMAIN-SUFFIX,apple.com.cn,DIRECT
+DOMAIN-SUFFIX,appstore.com,DIRECT
+DOMAIN-SUFFIX,cdn-apple.com,DIRECT
+DOMAIN-SUFFIX,icloud-content.com,DIRECT
+DOMAIN-SUFFIX,icloud.com,DIRECT
+DOMAIN,lf-webcast-gr-sourcecdn.bytegecko.com,DIRECT
+DOMAIN-SUFFIX,mzstatic.com,DIRECT
+DOMAIN,rmonitor.qq.com,DIRECT
+
+# AI 港日优选
+DOMAIN-SUFFIX,cerebras.ai,AI港日优选
+DOMAIN,copilot-proxy.githubusercontent.com,AI港日优选
+DOMAIN,copilot.microsoft.com,AI港日优选
+DOMAIN-SUFFIX,githubcopilot.com,AI港日优选
+DOMAIN-SUFFIX,grok.com,AI港日优选
+DOMAIN-SUFFIX,huggingface.co,AI港日优选
+DOMAIN-SUFFIX,kimi.ai,AI港日优选
+DOMAIN-SUFFIX,mistral.ai,AI港日优选
+DOMAIN-SUFFIX,moonshot.ai,AI港日优选
+DOMAIN-SUFFIX,perplexity.ai,AI港日优选
+DOMAIN-SUFFIX,perplexity.com,AI港日优选
+DOMAIN-SUFFIX,poe.com,AI港日优选
+DOMAIN,pplx-res.cloudinary.com,AI港日优选
+DOMAIN-SUFFIX,pplx.ai,AI港日优选
+DOMAIN-SUFFIX,typesafe.ai,AI港日优选
+DOMAIN-SUFFIX,x.ai,AI港日优选
