@@ -3,8 +3,7 @@
 #!author=衍远
 
 [Script]
-http-request ^https?://([a-z0-9-]+\.)?bilibili\.com/(video/BV|bangumi/play/(ep|ss)|space/|live/|\d+) script-path=https://raw.githubusercontent.com/Yanyuan324/YanYuan-lilite-plugins/main/loon/%E5%93%94%E5%93%A9%E5%93%94%E5%93%A9%E8%B7%B3%E8%BD%BB%E5%93%A9.js, tag=哔哩哔哩跳轻哩
-http-request ^https?://b23\.tv/ script-path=https://raw.githubusercontent.com/Yanyuan324/YanYuan-lilite-plugins/main/loon/%E5%93%94%E5%93%A9%E5%93%94%E5%93%A9%E8%B7%B3%E8%BD%BB%E5%93%A9.js, tag=哔哩哔哩短链跳轻哩
+http-request ^https?://(www\.|m\.|space\.|live\.)?bilibili\.com/(video/BV|bangumi/play/(ep|ss)|space/|live/|\d+) script-path=https://raw.githubusercontent.com/Yanyuan324/YanYuan-lilite-plugins/main/loon/%E5%93%94%E5%93%A9%E5%93%94%E5%93%A9%E8%B7%B3%E8%BD%BB%E5%93%A9.js, tag=哔哩哔哩跳轻哩
 
 [MITM]
-hostname = %APPEND% *.bilibili.com, b23.tv
+hostname = %APPEND% bilibili.com, www.bilibili.com, m.bilibili.com, space.bilibili.com, live.bilibili.com
