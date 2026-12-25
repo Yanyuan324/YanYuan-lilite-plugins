@@ -1,0 +1,18 @@
+# 衍远AI规则
+
+DOMAIN-SUFFIX,cerebras.ai
+DOMAIN,copilot-proxy.githubusercontent.com
+DOMAIN,copilot.microsoft.com
+DOMAIN-SUFFIX,githubcopilot.com
+DOMAIN-SUFFIX,grok.com
+DOMAIN-SUFFIX,huggingface.co
+DOMAIN-SUFFIX,kimi.ai
+DOMAIN-SUFFIX,mistral.ai
+DOMAIN-SUFFIX,moonshot.ai
+DOMAIN-SUFFIX,perplexity.ai
+DOMAIN-SUFFIX,perplexity.com
+DOMAIN-SUFFIX,poe.com
+DOMAIN,pplx-res.cloudinary.com
+DOMAIN-SUFFIX,pplx.ai
+DOMAIN-SUFFIX,typesafe.ai
+DOMAIN-SUFFIX,x.ai
