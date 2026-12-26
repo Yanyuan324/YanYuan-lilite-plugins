@@ -1,0 +1,16 @@
+# 衍远GitHub规则
+
+DOMAIN-SUFFIX,github.com
+DOMAIN-SUFFIX,github.io
+DOMAIN-SUFFIX,githubusercontent.com
+DOMAIN-SUFFIX,githubassets.com
+DOMAIN-SUFFIX,github.dev
+DOMAIN-SUFFIX,github.blog
+DOMAIN-SUFFIX,githubstatus.com
+DOMAIN-SUFFIX,github.community
+DOMAIN,api.github.com
+DOMAIN,raw.githubusercontent.com
+DOMAIN,objects.githubusercontent.com
+DOMAIN,codeload.github.com
+DOMAIN,ghcr.io
+DOMAIN,pkg.github.com
