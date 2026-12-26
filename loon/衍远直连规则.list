@@ -22,7 +22,7 @@ IP-CIDR,198.18.0.0/15,no-resolve
 IP-CIDR6,::1/128,no-resolve
 IP-CIDR6,fc00::/7,no-resolve
 IP-CIDR6,fe80::/10,no-resolve
-GEOIP,cn
+GEOIP,cn,no-resolve
 
 # 国内 AI
 DOMAIN-SUFFIX,kimi.com
