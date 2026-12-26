@@ -1,5 +1,5 @@
 #!name = 淘宝只留推荐
-#!desc = 淘宝首页顶栏只保留「推荐」，隐藏关注和大促频道。需开启 MitM。
+#!desc = 淘宝首页顶栏只保留「推荐」，隐藏关注和大促频道。需开启 MitM。v1.0.4
 #!author = 衍远
 #!homepage = https://github.com/Yanyuan324/YanYuan-plugins
 #!tag = 淘宝,精简
