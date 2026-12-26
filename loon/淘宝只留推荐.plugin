@@ -1,11 +1,11 @@
-#!name = 淘宝只留推荐 v1.0.5
-#!desc = 淘宝首页顶栏只保留「推荐」，隐藏关注和大促频道。需开启 MitM。v1.0.5
+#!name = 淘宝只留推荐 v1.0.6
+#!desc = 淘宝首页顶栏只保留「推荐」，隐藏关注和大促频道。需开启 MitM。v1.0.6
 #!author = 衍远
 #!homepage = https://github.com/Yanyuan324/YanYuan-plugins
 #!tag = 淘宝,精简
 
 [Script]
-http-response ^https?:\/\/(?:acs|guide-acs|trade-acs)\.m\.taobao\.com(?:\.[A-Za-z0-9.-]+)?\/gw\/mtop\.taobao\.wireless\.home\.(?:newface\.(?:awesome|stream)\.(?:get|newget)|awesome\.(?:get|recommend|homepage\.recommend|update)|refresh)\/ script-path=https://raw.githubusercontent.com/Yanyuan324/YanYuan-plugins/main/loon/%E6%B7%98%E5%AE%9D%E5%8F%AA%E7%95%99%E6%8E%A8%E8%8D%904.js, requires-body=true, binary-body-mode=false, timeout=30, tag=淘宝只留推荐
+http-response ^https?:\/\/(?:acs|guide-acs|trade-acs)\.m\.taobao\.com(?:\.[A-Za-z0-9.-]+)?\/gw\/mtop\.taobao\.wireless\.home\.(?:newface\.(?:awesome|stream)\.(?:get|newget)|awesome\.(?:get|recommend|homepage\.recommend|update)|refresh)\/ script-path=https://raw.githubusercontent.com/Yanyuan324/YanYuan-plugins/main/loon/%E6%B7%98%E5%AE%9D%E5%8F%AA%E7%95%99%E6%8E%A8%E8%8D%905.js, requires-body=true, binary-body-mode=false, timeout=30, tag=淘宝只留推荐
 
 [Mitm]
 hostname = acs.m.taobao.com, guide-acs.m.taobao.com, trade-acs.m.taobao.com
