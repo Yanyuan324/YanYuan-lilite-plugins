@@ -25,5 +25,9 @@ IP-CIDR6,fe80::/10,no-resolve
 GEOIP,cn
 
 # 国内 AI
-DOMAIN-SUFFIX,kimi.ai
-DOMAIN-SUFFIX,moonshot.ai
+DOMAIN-SUFFIX,kimi.com
+DOMAIN-SUFFIX,moonshot.cn
+DOMAIN-SUFFIX,chatglm.cn
+DOMAIN-SUFFIX,minimaxi.com
+DOMAIN,dashscope.aliyuncs.com
+DOMAIN-SUFFIX,stepfun.com
